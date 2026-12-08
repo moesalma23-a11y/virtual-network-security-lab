@@ -22,7 +22,7 @@ Wazuh • Suricata • Wireshark • Kali Linux • Windows Server • VirtualBo
 
 ## Goal
 
-After earning my CompTIA Network+ and Security+ certifications, I wanted to gain more hands-on experience with networking and cybersecurity technologies while continuing my education. Building this virtualized lab allows me to practice configuring network devices, implementing security controls, and using tools commonly found in cybersecurity environments.
+After earning my CCNA, CompTIA Network+ and Security+ certifications, I wanted to gain more hands-on experience with networking and cybersecurity technologies while continuing my education. Building this virtualized lab allows me to practice configuring network devices, implementing security controls, and using tools commonly found in cybersecurity environments.
 
 **Virtual Cybersecurity Lab Using a Physical Cisco Switch and Virtual Machines Hosted on a Windows PC**
 
